@@ -1,0 +1,5 @@
+interface:
+  display_name: "Grilling"
+  short_description: "Interview a plan down its decision tree"
+policy:
+  allow_implicit_invocation: true
